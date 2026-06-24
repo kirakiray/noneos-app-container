@@ -1,0 +1,23 @@
+{
+  "name": "noneos-app-container",
+  "version": "1.0.0",
+  "description": "Containers for deploying static web applications",
+  "homepage": "https://github.com/kirakiray/noneos-app-container#readme",
+  "bugs": {
+    "url": "https://github.com/kirakiray/noneos-app-container/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kirakiray/noneos-app-container.git"
+  },
+  "license": "Apache-2.0",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "static": "node scripts/static.js"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
