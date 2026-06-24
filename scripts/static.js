@@ -13,7 +13,7 @@ const servers = ports.map((port) => {
   });
 
   instance.listen(port, '0.0.0.0', () => {
-    console.log(`Static server listening on http://0.0.0.0:${port}`);
+    console.log(`Static server listening on http://localhost:${port}`);
   });
 
   return instance;
